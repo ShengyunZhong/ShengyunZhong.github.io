@@ -68,14 +68,7 @@
     </div>
     <div class="copy-toast" id="copy-toast"></div>
     <script src="./assets/js/copy-email.js" defer></script>
-    <script>
-      // Pageview for the visitor log (same worker as the homepage map); records which note was opened.
-      fetch("https://shengyun-visitor-api.shengyunzhong.workers.dev/track", {
-        method: "POST", mode: "cors", keepalive: true,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ path: location.pathname + location.search, referrer: document.referrer || "" })
-      }).catch(function () {});
-    </script>
+    <script src="./assets/js/track.js" defer></script>
     <!-- Statcounter (invisible) -->
     <script type="text/javascript">
       var sc_project=13368770;

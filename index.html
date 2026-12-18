@@ -22,7 +22,6 @@
     <link rel="stylesheet" href="./assets/css/font.css">
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
-    <link rel="stylesheet" href="./assets/css/visitor-map.css?v=3">
     <link rel="stylesheet" href="./assets/css/nav.css?v=1">
     <style>
       .seeking { color: #d9480f; font-weight: bold; }
@@ -155,31 +154,6 @@
 </ol>
 </div>
 
-      <section class="vm-section" id="site-analytics" data-api="https://shengyun-visitor-api.shengyunzhong.workers.dev">
-        <div class="vm-header">
-          <h2>Site Analytics</h2>
-          <span class="vm-stat"><strong class="vm-all-time">–</strong> times all-time</span>
-          <span class="vm-stat"><strong class="vm-last-30">–</strong> times in 30 days</span>
-        </div>
-        <div class="vm-body">
-          <div class="vm-map">
-            <svg class="vm-svg" role="img" aria-label="Interactive world map of visitor locations"></svg>
-            <div class="vm-controls">
-              <button type="button" class="vm-zoom-in" aria-label="Zoom in">+</button>
-              <button type="button" class="vm-zoom-out" aria-label="Zoom out">&minus;</button>
-              <button type="button" class="vm-reset" aria-label="Reset view">&#8634;</button>
-            </div>
-            <div class="vm-tip" hidden></div>
-            <div class="vm-popup" hidden></div>
-          </div>
-          <div class="vm-locations">
-            <h3>Locations</h3>
-            <ul class="vm-locations-list"><li class="vm-empty">Loading…</li></ul>
-          </div>
-        </div>
-      </section>
-      <script src="./assets/js/world-map-data.js?v=2" defer></script>
-      <script src="./assets/js/visitor-map.js?v=6" defer></script>
 
       <br>
       <p><small>Powered by <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
@@ -190,6 +164,7 @@
     </div>
     <div class="copy-toast" id="copy-toast"></div>
     <script src="./assets/js/copy-email.js" defer></script>
+    <script src="./assets/js/track.js" defer></script>
     <!-- Statcounter (invisible) -->
     <script type="text/javascript">
       var sc_project=13368770;
