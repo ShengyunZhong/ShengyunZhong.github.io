@@ -23,6 +23,7 @@
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/visitor-map.css?v=3">
+    <link rel="stylesheet" href="./assets/css/nav.css?v=1">
     <style>
       .seeking { color: #d9480f; font-weight: bold; }
       .copy-toast { position: fixed; left: 50%; top: 50%; transform: translate(-50%, calc(-100% - 12px)); white-space: nowrap; background: #222; color: #fff; padding: 8px 16px; border-radius: 6px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 99; }
@@ -31,6 +32,7 @@
   </head>
   <body>
     <div class="wrapper">
+      <nav class="top-nav"><a href="./" class="is-active">Home</a><a href="notes.html">Notes</a></nav>
       <header>
         <a class="image avatar"><img src="./assets/img/avatar.jpg" alt="avatar" /></a>
 
@@ -187,22 +189,7 @@
       </footer>
     </div>
     <div class="copy-toast" id="copy-toast"></div>
-    <script>
-      (function () {
-        var addr = ['zhong.sheng', 'northeastern.edu'].join('@');
-        var toast = document.getElementById('copy-toast');
-        function show(msg, x, y) { toast.textContent = msg; var w = toast.offsetWidth || 280; x = Math.min(Math.max(x, w / 2 + 8), window.innerWidth - w / 2 - 8); y = Math.max(y, 56); toast.style.left = x + 'px'; toast.style.top = y + 'px'; toast.classList.add('show'); clearTimeout(show.t); show.t = setTimeout(function () { toast.classList.remove('show'); }, 1800); }
-        function fallback() { var t = document.createElement('textarea'); t.value = addr; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} document.body.removeChild(t); return ok; }
-        document.querySelectorAll('.copy-email').forEach(function (el) {
-          el.addEventListener('click', function (e) {
-            e.preventDefault();
-            var x = e.clientX, y = e.clientY; if (!x && !y) { var r = el.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top; } var done = function () { show('Email copied: ' + addr, x, y); };
-            if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(addr).then(done, function () { fallback() ? done() : show(addr, x, y); }); }
-            else { fallback() ? done() : show(addr, x, y); }
-          });
-        });
-      })();
-    </script>
+    <script src="./assets/js/copy-email.js" defer></script>
     <!-- Statcounter (invisible) -->
     <script type="text/javascript">
       var sc_project=13368770;

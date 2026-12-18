@@ -1,0 +1,12 @@
+/* Top navigation (Home / Notes), shared by every page. */
+.wrapper { position: relative; }
+
+.top-nav { position: absolute; top: 24px; right: 0; z-index: 5; font-size: 17px; }
+.top-nav a { color: #595959; margin-left: 22px; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.top-nav a:hover { color: #043361; }
+.top-nav a.is-active { color: #043361; border-bottom-color: #043361; font-weight: 500; }
+
+@media screen and (max-width: 960px) {
+  .top-nav { top: 0; }
+  .top-nav a { margin-left: 16px; }
+}

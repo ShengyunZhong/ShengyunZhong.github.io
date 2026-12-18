@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <title>Notes | Shengyun Zhong</title>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Shengyun Zhong's notes — daily learning log and paper notes on robotics, agents and vision-language models.">
+    <link rel="canonical" href="https://shengyunzhong.github.io/notes.html"/>
+
+    <link rel="icon" media="(prefers-color-scheme:dark)" href="./assets/img/favicon-dark.png" type="image/png" />
+    <link rel="icon" media="(prefers-color-scheme:light)" href="./assets/img/favicon.png" type="image/png" />
+    <script src="./assets/js/favicon-switcher.js" defer></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./assets/css/font.css">
+    <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
+    <link rel="stylesheet" href="./assets/css/nav.css?v=1">
+    <link rel="stylesheet" href="./assets/css/notes.css?v=1">
+    <style>
+      .copy-toast { position: fixed; left: 50%; top: 50%; transform: translate(-50%, calc(-100% - 12px)); white-space: nowrap; background: #222; color: #fff; padding: 8px 16px; border-radius: 6px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 99; }
+      .copy-toast.show { opacity: 1; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous" defer></script>
+    <script src="./assets/js/notes.js?v=1" defer></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <nav class="top-nav"><a href="./">Home</a><a href="notes.html" class="is-active">Notes</a></nav>
+      <header>
+        <a class="image avatar" href="./"><img src="./assets/img/avatar.jpg" alt="avatar" /></a>
+
+        <h1>Shengyun Zhong</h1>
+
+        <position>M.S. Student in ECE</position>
+        <br>
+        <a href="https://www.northeastern.edu/" rel="noopener"><autocolor>Northeastern University</autocolor></a>
+        <br>
+        <a href="#" class="copy-email" title="Click to copy email"><email>zhong.sheng (at) northeastern.edu</email></a>
+
+        <br>
+        <br>
+        <div class="social-icons">
+          <a href="https://scholar.google.com/citations?user=rKhYq1gAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+          <a href="https://github.com/ShengyunZhong" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/shengyun-zhong-0202692a9/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <br>
+      </header>
+      <section>
+
+<h2 id="notes">Notes</h2>
+<p class="nt-intro">A daily log of what I am learning: paper notes and learning roadmaps in robotics, agents, and vision-language models.</p>
+
+<div id="notes-app" data-base="notes/"><p class="nt-empty">Loading…</p></div>
+
+      <br>
+      <p><small>Powered by <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
+
+      </section>
+      <footer>
+      </footer>
+    </div>
+    <div class="copy-toast" id="copy-toast"></div>
+    <script src="./assets/js/copy-email.js" defer></script>
+    <script>
+      // Pageview for the visitor log (same worker as the homepage map); records which note was opened.
+      fetch("https://shengyun-visitor-api.shengyunzhong.workers.dev/track", {
+        method: "POST", mode: "cors", keepalive: true,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ path: location.pathname + location.search, referrer: document.referrer || "" })
+      }).catch(function () {});
+    </script>
+    <!-- Statcounter (invisible) -->
+    <script type="text/javascript">
+      var sc_project=13368770;
+      var sc_invisible=1;
+      var sc_security="1b18b1b6";
+    </script>
+    <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+    <noscript><img src="https://c.statcounter.com/13368770/0/1b18b1b6/1/" alt="" referrerPolicy="no-referrer-when-downgrade" style="display:none"></noscript>
+  </body>
+</html>

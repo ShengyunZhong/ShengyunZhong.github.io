@@ -1,0 +1,109 @@
+/* Notes (小记): list page and single-note page. */
+
+:root {
+  --nt-ink: #043361;
+  --nt-muted: #8a8a8a;
+  --nt-rule: #ececec;
+  --nt-robotics: #0f766e;
+  --nt-agent: #b45309;
+  --nt-vlm: #4338ca;
+}
+
+/* Category marker: colored dot + plain text label */
+.nt-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: #bbb; }
+.nt-c-robotics { background: var(--nt-robotics); }
+.nt-c-agent { background: var(--nt-agent); }
+.nt-c-vlm { background: var(--nt-vlm); }
+
+.nt-intro { margin: -4px 0 18px; }
+
+/* Category tabs */
+.nt-tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--nt-rule); margin: 0 0 14px; }
+.nt-tab {
+  background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  padding: 6px 12px 7px; font: inherit; font-size: 17px; color: #595959; cursor: pointer;
+}
+.nt-tab:hover { color: var(--nt-ink); }
+.nt-tab.is-active { color: var(--nt-ink); border-bottom-color: var(--nt-ink); font-weight: 500; }
+.nt-count { font-family: "Ubuntu Mono", monospace; font-size: 12px; color: #aaa; margin-left: 5px; }
+
+/* Type chips + search */
+.nt-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 0 0 6px; }
+.nt-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.nt-chip {
+  font: inherit; font-size: 14px; line-height: 1; padding: 6px 11px; border-radius: 999px;
+  border: 1px solid #dcdcdc; background: #fff; color: #595959; cursor: pointer;
+}
+.nt-chip:hover { border-color: #b5b5b5; color: var(--nt-ink); }
+.nt-chip.is-active { background: var(--nt-ink); border-color: var(--nt-ink); color: #fff; }
+.nt-search {
+  font: inherit; font-size: 14px; padding: 5px 10px; width: 190px; max-width: 100%;
+  border: 1px solid #dcdcdc; border-radius: 6px; color: #333; background: #fff;
+}
+.nt-search:focus { outline: none; border-color: var(--nt-ink); }
+
+/* Pinned roadmaps */
+.nt-pinned { margin: 16px 0 4px; display: grid; gap: 10px; }
+.nt-pin {
+  display: block; padding: 10px 14px; border: 1px solid var(--nt-rule); border-left: 3px solid var(--nt-ink);
+  border-radius: 4px; background: #f8fafc; color: inherit;
+}
+.nt-pin:hover { background: #f1f5fa; color: inherit; }
+.nt-pin-label { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--nt-muted); }
+.nt-pin-title { display: block; font-size: 18px; font-weight: 500; color: var(--nt-ink); margin: 1px 0 2px; }
+.nt-pin .nt-summary { margin: 0; }
+
+/* Chronological list */
+.nt-month { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #a0a0a0; font-weight: 600; margin: 22px 0 2px; }
+.nt-list { list-style: none; padding: 0; margin: 0; }
+.nt-item { display: flex; gap: 16px; padding: 11px 0; border-bottom: 1px solid #f2f2f2; }
+.nt-item:last-child { border-bottom: 0; }
+.nt-date { flex: 0 0 50px; font-family: "Ubuntu Mono", monospace; font-size: 13px; color: #a0a0a0; padding-top: 4px; white-space: nowrap; }
+.nt-main { min-width: 0; flex: 1; }
+.nt-title { font-size: 18px; font-weight: 500; color: var(--nt-ink); }
+.nt-title:hover { color: #39c; }
+.nt-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 13.5px; color: var(--nt-muted); margin-top: 1px; }
+.nt-cat { display: inline-flex; align-items: center; color: #595959; }
+.nt-type { border: 1px solid #dedede; border-radius: 3px; padding: 0 5px; font-size: 12px; line-height: 17px; color: #777; }
+.nt-tag { color: #9a9a9a; }
+.nt-summary { margin: 3px 0 0; font-size: 15.5px; color: #595959; }
+.nt-empty { color: var(--nt-muted); font-style: italic; margin: 24px 0; }
+.nt-foot { margin-top: 22px; font-size: 13px; color: #a0a0a0; }
+
+/* Single note */
+.nt-back { display: inline-block; font-size: 15px; margin-bottom: 14px; }
+.nt-h1 { font-size: 30px; font-weight: 500; color: var(--nt-ink); line-height: 1.2; margin: 0 0 8px; }
+.nt-note-meta { font-size: 14.5px; margin-bottom: 6px; }
+.nt-note-meta a { font-size: 14.5px; }
+.nt-rule { border: 0; height: 1px; background: var(--nt-rule); margin: 16px 0 22px; }
+
+.nt-body { font-size: 17px; line-height: 1.65; color: #3f3f3f; font-family: "Crimson Pro", "Noto Serif SC", "Songti SC", serif; }
+.nt-body h1, .nt-body h2 { font-size: 22px; margin: 30px 0 10px; }
+.nt-body h3 { font-size: 18px; margin: 24px 0 8px; }
+.nt-body h4 { font-size: 16px; margin: 20px 0 6px; }
+.nt-body p, .nt-body ul, .nt-body ol, .nt-body table { margin: 0 0 14px; }
+.nt-body li { margin: 3px 0; }
+.nt-body li > ul, .nt-body li > ol { margin: 3px 0 0; }
+.nt-body strong { font-weight: 600; color: #222; }
+.nt-body img { display: block; margin: 16px auto; border-radius: 4px; }
+.nt-body code { font-size: 14px; background: #f5f5f7; border-radius: 3px; padding: 1px 5px; }
+.nt-body pre { max-width: none; font-size: 13.5px; line-height: 1.5; margin: 0 0 16px; }
+.nt-body pre code { background: none; padding: 0; font-size: inherit; }
+.nt-body blockquote { border-left: 3px solid #d7dee8; background: #fafbfc; font-style: normal; font-size: inherit; color: #555; margin: 0 0 16px; padding: 8px 14px; }
+.nt-body blockquote p:last-child { margin-bottom: 0; }
+.nt-body table { font-size: 15px; display: block; overflow-x: auto; }
+.nt-body th { font-weight: 600; border-bottom: 2px solid #e0e0e0; }
+.nt-body hr { margin: 24px 0; }
+.nt-body .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+
+.nt-pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--nt-rule); font-size: 15px; }
+.nt-pager a { max-width: 48%; }
+.nt-pager .nt-pager-next { margin-left: auto; text-align: right; }
+.nt-pager small { display: block; font-size: 12px; color: var(--nt-muted); letter-spacing: .05em; text-transform: uppercase; }
+
+@media screen and (max-width: 480px) {
+  .nt-item { display: block; }
+  .nt-date { padding: 0 0 2px; }
+  .nt-search { width: 100%; }
+  .nt-h1 { font-size: 26px; }
+}
